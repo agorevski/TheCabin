@@ -105,6 +105,12 @@ desktop.ini
 *.stackdump
 
 # MAUI / Android specific
+/android/.gradle/
+/android/.kotlin/
+/android/.idea/
+/android/**/build/
+/android/local.properties
+!/android/app/src/main/**/*.xml
 *.apk
 *.aab
 *.aar
